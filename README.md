@@ -39,11 +39,9 @@ Stage 4 – Outreach
 
 # Setup
 
-Install dependencies:
-
-bash pip install -r requirements.txt 
-
-Create a .env file:
+Installed dependencies:
+ 
+Created a .env file:
 
 env PROSPEO_API_KEY=your_key BREVO_API_KEY=your_key  SENDER_EMAIL=your_verified_sender SENDER_NAME=Your Name  DRY_RUN=True 
 
@@ -65,6 +63,4 @@ bash python main.py stripe.com
 - Deduplication layer
 - Dry-run mode for safe testing
 - Modular pipeline architecture
-:::  After creating the README, tell me: text id="njv54s"
-README done
 ```
