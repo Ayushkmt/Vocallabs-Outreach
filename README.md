@@ -68,5 +68,3 @@ bash python main.py stripe.com
 :::  After creating the README, tell me: text id="njv54s"
 README done
 ```
-
-and we'll move to Phase 3: cleaning the ZIP contents
